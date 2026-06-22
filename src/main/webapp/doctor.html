@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Doctor Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Doctor Management</h1>
+
+<h2>Add Doctor</h2>
+
+<form action="doctor" method="post">
+
+<input type="hidden" name="action" value="add">
+
+Doctor Name:<input type="text" name="doctorName"><br><br>
+Specialization:<input type="text" name="doctorSpecialization"><br><br>
+Experience:<input type="text" name="experience"><br><br>
+Contact Number:<input type="text" name="contactNumber"><br><br>
+
+<button>Add Doctor</button>
+
+</form>
+
+<hr>
+
+<h2>Update Doctor</h2>
+
+<form action="doctor" method="post">
+
+<input type="hidden" name="action" value="update">
+
+Doctor ID:<input type="number" name="doctorId"><br><br>
+Doctor Name:<input type="text" name="doctorName"><br><br>
+Specialization:<input type="text" name="doctorSpecialization"><br><br>
+Experience:<input type="text" name="experience"><br><br>
+Contact Number:<input type="text" name="contactNumber"><br><br>
+
+<button>Update Doctor</button>
+
+</form>
+
+<hr>
+
+<h2>Delete Doctor</h2>
+
+<form action="doctor" method="post">
+
+<input type="hidden" name="action" value="delete">
+
+Doctor ID:<input type="number" name="doctorId"><br><br>
+
+<button>Delete Doctor</button>
+
+</form>
+
+<hr>
+
+<h2>Search Doctor</h2>
+
+<form action="doctor" method="post">
+
+<input type="hidden" name="action" value="search">
+
+Doctor ID:<input type="number" name="doctorId"><br><br>
+
+<button>Search Doctor</button>
+
+</form>
+
+<hr>
+
+<h2>View Doctors</h2>
+
+<form action="doctor" method="post">
+
+<input type="hidden" name="action" value="view">
+
+<button>View All Doctors</button>
+
+</form>
+
+</body>
+</html>

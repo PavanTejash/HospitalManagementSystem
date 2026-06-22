@@ -1,0 +1,14 @@
+# Maven target folder
+target/
+
+# Eclipse files
+.settings/
+.classpath
+.project
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

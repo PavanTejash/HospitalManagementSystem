@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Appointment Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Appointment Management</h1>
+
+<h2>Book Appointment</h2>
+
+<form action="appointment" method="post">
+
+<input type="hidden" name="action" value="add">
+
+Patient ID:<input type="number" name="patientId"><br><br>
+
+Doctor ID:<input type="number" name="doctorId"><br><br>
+
+Date:<input type="date" name="date"><br><br>
+
+Time:<input type="time" name="time"><br><br>
+
+<button>Book Appointment</button>
+
+</form>
+
+<hr>
+
+<h2>Update Appointment</h2>
+
+<form action="appointment" method="post">
+
+<input type="hidden" name="action" value="update">
+
+Appointment ID:<input type="number" name="appointmentId"><br><br>
+
+Patient ID:<input type="number" name="patientId"><br><br>
+
+Doctor ID:<input type="number" name="doctorId"><br><br>
+
+Date:<input type="date" name="date"><br><br>
+
+Time:<input type="time" name="time"><br><br>
+
+<button>Update Appointment</button>
+
+</form>
+
+<hr>
+
+<h2>Cancel Appointment</h2>
+
+<form action="appointment" method="post">
+
+<input type="hidden" name="action" value="delete">
+
+Appointment ID:<input type="number" name="appointmentId"><br><br>
+
+<button>Cancel Appointment</button>
+
+</form>
+
+<hr>
+
+<h2>Search Appointment</h2>
+
+<form action="appointment" method="post">
+
+<input type="hidden" name="action" value="search">
+
+Appointment ID:<input type="number" name="appointmentId"><br><br>
+
+<button>Search Appointment</button>
+
+</form>
+
+<hr>
+
+<h2>View Appointments</h2>
+
+<form action="appointment" method="post">
+
+<input type="hidden" name="action" value="view">
+
+<button>View All Appointments</button>
+
+</form>
+
+</body>
+</html>
